@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "strict": false,
+    "noImplicitAny": false,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "lib": ["ES5", "ES2015", "ES2016", "ES2017"],
+    "outDir": "./build",
+    "typeRoots": ["./@types"],
+    "types": ["nakama-runtime"]
+  },
+  "include": ["main.ts"],
+  "exclude": ["node_modules", "build"]
+}

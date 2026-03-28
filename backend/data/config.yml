@@ -1,0 +1,33 @@
+name: "tictactoe-nakama"
+
+logger:
+  level: "INFO"
+  stdout: true
+
+console:
+  port: 7351
+  address: "0.0.0.0"
+  username: "admin"
+  password: "adminpassword"
+
+socket:
+  port: 7350
+  address: "0.0.0.0"
+  protocol: "tcp"
+  max_message_size_bytes: 131072
+  read_timeout_ms: 10000
+  write_timeout_ms: 10000
+  idle_timeout_ms: 60000
+
+runtime:
+  http_key: "defaulthttpkey"
+  js_entrypoint: "main.js"
+
+session:
+  encryption_key: "defaultencryptionkey"
+  token_expiry_sec: 7200
+
+matchmaker:
+  max_tickets: 50
+  interval_sec: 5
+  max_intervals: 10
